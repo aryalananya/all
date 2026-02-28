@@ -1,0 +1,64 @@
+
+<html>
+    <head>
+        <title>Navbar</title>
+        <link rel="stylesheet"href=¨style.css¨>
+          <span class="border trans"style=¨font-size:40px¨>
+            <center>welcome all to this website</center>
+          </span>  <br>
+             
+        
+    </head>
+    <body>
+        <div class="topnav">
+            <a class="active"href="index.html">Home</a>
+            <a href="about.html">About_Us</a>
+            <a href="gallery.html">Gallery</a>
+            <a href="contact.html">contact_Us</a>
+        </div>
+        <center>
+        <section>
+            <img class="mySlides" src="nice.jpeg" style="height:500px;">
+            <img class="mySlides" src="nice 2 jpg" style="height:500px;">
+            <img class="mySlides" src="returant.jpeg" style="height:500px;">
+        </section>
+        </center>
+        <script>
+            var myIndex=0;
+            carousel();
+            function carousel() {
+                var i;
+                var x=document.getElementsByClassName("mySlides");
+                for(i=0;i<x.length; i++){
+                    x[i].style.display="none";
+                }
+                myIndex++;
+                if(myIndex>x.length){myIndex="1"}
+                x[myIndex-1].style.display="block";
+                setTimeout(carousel ,3000);
+            }
+        </script>
+        <section class="section section-dark">
+            <h2>Section 1</h2>
+            <p>A restaurant is a commercial establishment that prepares and serves food and beverages to customers for on-site consumption, typically for payment. It is defined by its service model, offering prepared meals, often with table service. Key synonyms include café, bistro, diner, brasserie, and eatery. 
+        </section>
+        <div class="pimg3">
+            <div class="ptext">
+                <span class="border trans">Image three to text</span>
+            </div>
+        </div>
+        <div class="pimg2">
+            <div class="ptext">
+                <span class="border trans">Image two to text</span>
+            </div>
+        </div>
+        <div class="pimg1">
+            <div class="ptext">
+                <span class="border trans">Image one to text</span>
+            </div>
+        </div>
+        <div class="footer">
+            @copy all  rights reserved  Ananya
+        </div>
+    </body>
+</html>
